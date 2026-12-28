@@ -2,11 +2,12 @@
 
 One API key for Claude, GPT, Gemini, DeepSeek, GLM, Qwen and more — now callable directly from any MCP client.
 
-ModelTunnel's hosted MCP server lets Claude Code, Cursor, Codex, Cline, Roo Code, Open WebUI, Dify and other agents chat with 20+ models, list the catalogue with live prices, and check the account balance and spend.
+ModelTunnel's hosted MCP server lets Claude.ai, Claude Desktop, Claude Code, ChatGPT, Cursor, VS Code, Codex, Cline, Roo Code, and Dify call frontier LLMs, generate/edit images (Seedream 5.0 Flash at $0.00954/img, Nano Banana Pro, GPT Image), and generate videos (Seedance 2.0 Mini -52%, Veo 3.1 -20%).
 
 - Endpoint: `https://modeltunnel.ai/mcp`
 - Transport: Streamable HTTP
-- Auth: `Authorization: Bearer sk-mt-...` — create a key at <https://modeltunnel.ai/keys>
+- Auth: **OAuth 2.1** (zero-key 2-click connect in Claude / Cursor / VS Code) or `Authorization: Bearer sk-mt-...` from <https://modeltunnel.ai/keys>
+- Claude Connector Guide: <https://modeltunnel.ai/claude-connector> (中文: <https://modeltunnel.ai/zh/claude-connector>)
 - Website: <https://modeltunnel.ai>
 - Registry: [`io.github.redwoo/modeltunnel`](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.redwoo/modeltunnel)
 - Glama: [ModelTunnel connector](https://glama.ai/mcp/connectors/ai.modeltunnel/model-tunnel)
@@ -21,6 +22,10 @@ ModelTunnel's hosted MCP server lets Claude Code, Cursor, Codex, Cline, Roo Code
 | `list_models` | List models with provider, context window, capabilities and price per 1M tokens. |
 | `get_balance` | Current account balance (USD) and subscription plan. |
 | `get_usage` | Spend and tokens per model over the last N days. |
+| `generate_image` | Generate watermark-free AI images (defaults to `dola-seedream-5-0-flash-260915` at $0.00954/img). |
+| `edit_image` | Edit or restyle existing images via Seedream 5.5 / 5.0 / GPT Image. |
+| `generate_video` | Start async video generation with Seedance 2.0 Mini (-52%), Veo 3.1 (-20%), or Sora. |
+| `get_video_status` | Poll video generation status and retrieve the finished video URL. |
 
 ## Setup
 

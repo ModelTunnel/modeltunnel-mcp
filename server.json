@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.redwoo/modeltunnel",
   "title": "ModelTunnel",
-  "description": "One API key for Claude, GPT, Gemini, DeepSeek, GLM, Qwen and more. Chat and check usage via MCP.",
-  "version": "1.0.0",
-  "websiteUrl": "https://modeltunnel.ai",
+  "description": "OAuth 2.1 & API key MCP gateway for Claude, GPT, Gemini, DeepSeek, Seedream image gen/edit, and Seedance/Veo video gen.",
+  "version": "1.1.0",
+  "websiteUrl": "https://modeltunnel.ai/claude-connector",
   "icons": [
     {
       "src": "https://modeltunnel.ai/icon.svg",
